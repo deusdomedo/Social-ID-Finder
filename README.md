@@ -89,8 +89,6 @@ A extensão **não coleta, não armazena e não envia dados ao desenvolvedor**. 
 
 ## Limitações e solução de problemas
 
-- **Sites mudam o layout.** Se o card não estiver no lugar esperado, ele cai para o modo flutuante. Para ajustar a posição, edite a função `anchor()` da rede em `content.js`.
-- **Instagram:** ao navegar de um perfil para outro sem recarregar, é preciso estar logado para o ID aparecer.
 - **TikTok:** o site pode pedir captcha, e aí o ID pode não ser encontrado até a verificação ser feita.
 - **X:** o ID é mostrado depois que a página carrega os dados do perfil (normalmente em menos de 1–2 s). Perfis suspensos ou inexistentes mostram `não encontrado`.
 - **Contas privadas ou restritas:** o ID aparece se o site o entrega ao navegador; se não, `não encontrado`.
