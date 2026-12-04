@@ -38,7 +38,7 @@ A extensão **só mostra identificadores públicos** que o próprio site já ent
 ## Instalação
 
 ### Firefox 
-Instale pela loja de extensões do Firefox: *(link)*.
+Instale pela loja de extensões do Firefox: *https://addons.mozilla.org/pt-BR/firefox/addon/social-id-finder/*.
 
 - **Desktop:** Firefox 140 ou mais novo.
 Abra o menu → **Extensões** → procure por *Social ID Finder*.
