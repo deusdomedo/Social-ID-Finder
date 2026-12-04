@@ -1,5 +1,7 @@
 # Social ID Finder
 
+https://addons.mozilla.org/pt-BR/firefox/addon/social-id-finder/
+
 Extensão de navegador que mostra o **ID permanente do perfil** que você está vendo, num card preto ao lado do nome de usuário. Clique no card para copiar.
 
 **Redes suportadas:** Instagram · X (Twitter) · TikTok · Bluesky · Reddit · GitHub · Steam
